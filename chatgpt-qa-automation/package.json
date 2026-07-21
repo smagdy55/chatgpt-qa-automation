@@ -1,0 +1,20 @@
+{
+  "name": "chatgpt-qa-automation",
+  "version": "1.0.0",
+  "description": "Data-driven UI automation framework for ChatGPT using Playwright + TypeScript + Excel",
+  "scripts": {
+    "login:setup": "npx ts-node global-setup.ts",
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "report": "npx playwright show-report reports/html-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.47.0",
+    "@types/node": "^20.14.0",
+    "xlsx": "^0.18.5",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.4",
+    "winston": "^3.13.0"
+  }
+}

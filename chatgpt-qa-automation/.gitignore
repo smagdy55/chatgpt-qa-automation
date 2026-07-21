@@ -1,0 +1,15 @@
+node_modules/
+dist/
+
+# Generated at runtime — not source
+reports/
+test-results/
+screenshots/*.png
+logs/*.log
+playwright-report/
+
+# Session file contains live authentication cookies — never commit this
+auth/storageState.json
+
+# Local env overrides
+.env
